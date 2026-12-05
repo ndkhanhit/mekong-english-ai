@@ -6,6 +6,8 @@
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
+**Live Demo:** https://mekong-english-aii.vercel.app/
+
 ## Overview
 
 AI-powered English learning web platform tailored to local An Giang educational materials, built with TypeScript. Designed for secondary school learners, hospitality/tourism staff, and community learners, the platform turns everyday Mekong Delta contexts into guided, confidence-building speaking practice.
